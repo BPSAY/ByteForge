@@ -295,16 +295,6 @@
     </footer>
 
     <script>
-/**
- * Данные Kanban-доски проекта ByteForge.
- *
- * Файл работает и как обычный <script> в браузере (window.BOARD_DATA),
- * и как модуль в Node (module.exports) — им пользуется tools/make-standalone.js.
- *
- * Задача: { id, title, desc, owner, tags, size, column }
- *   owner  — 'artem' | 'bogdan' | 'both'
- *   column — 'backlog' | 'ready' | 'progress' | 'review' | 'done'
- */
 (function (root) {
   const PROJECT = {
     name: 'ByteForge',
@@ -347,17 +337,13 @@
     { id: 'B-04', title: 'Права на удаление', desc: 'DELETE только при author_id = текущий.', owner: 'bogdan', tags: ['backend'], size: 'S', column: 'done' },
     { id: 'B-05', title: 'JUnit-тесты API', desc: '401/403, подмена автора, preflight, рестарт.', owner: 'bogdan', tags: ['backend', 'qa'], size: 'M', column: 'done' },
 
-    /* ---------- На проверке ---------- */
     { id: 'I-01', title: 'Сквозной прогон на API', desc: 'Пост виден из другого браузера, чужой не удалить, данные живут после рестарта.', owner: 'artem', tags: ['qa', 'интеграция'], size: 'S', column: 'review' },
 
-    /* ---------- В работе ---------- */
     { id: 'I-02', title: 'Фронт на режим rest', desc: 'API_MODE: mock → rest, сбросить старую mock-сессию.', owner: 'artem', tags: ['frontend', 'интеграция'], size: 'XS', column: 'progress' },
 
-    /* ---------- Готово к работе ---------- */
     { id: 'I-03', title: 'Запуск в две команды', desc: 'Собрать JAR и описать сборку в README.', owner: 'bogdan', tags: ['docs', 'сборка'], size: 'XS', column: 'ready' },
     { id: 'Q-01', title: 'Комментарии к постам', desc: 'Сначала контракт API, потом UI.', owner: 'both', tags: ['фича'], size: 'L', column: 'ready' },
 
-    /* ---------- Бэклог ---------- */
     { id: 'Q-02', title: 'Реакции (лайки)', desc: 'Одна реакция на пользователя на пост.', owner: 'both', tags: ['фича'], size: 'M', column: 'backlog' },
     { id: 'Q-03', title: 'Пагинация ленты', desc: 'Подгрузка при скролле, limit/offset в API.', owner: 'both', tags: ['фича'], size: 'M', column: 'backlog' },
     { id: 'Q-04', title: 'Поиск по постам', desc: 'Нужен индекс на стороне БД.', owner: 'both', tags: ['фича', 'бд'], size: 'L', column: 'backlog' },
