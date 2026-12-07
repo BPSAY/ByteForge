@@ -33,7 +33,10 @@
 ```
 ByteForge/
 ├── README.md
-└── frontend/        # MVP клиентской части форума (HTML/CSS/JS)
+├── backend/         # API на Java (HttpServer + H2), см. backend/README.md
+├── frontend/        # MVP клиентской части форума (HTML/CSS/JS)
+├── docs/            # Kanban-доска и отчёт по ДЗ №4
+└── tools/           # вспомогательные скрипты (сборка автономной доски)
 ```
 
 ## Статус: MVP фронтенда
@@ -47,6 +50,12 @@ ByteForge/
 
 Запуск и описание: [`frontend/README.md`](./frontend/README.md) \
 Контракт API для бэкенда: [`frontend/API.md`](./frontend/API.md)
+
+## Kanban-доска и отчёт
+
+- Доска: [`docs/board.html`](./docs/board.html) — открыть двойным кликом, интернет не нужен.
+- Отчёт по ДЗ №4 (роль, задачи, статусы): [`docs/report.md`](./docs/report.md)
+- Автономная версия доски для сдачи: `node tools/make-standalone.js`
 
 ------------------------------------------------------------------------
 
